@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-11T23:47:14+00:00",
+  "generated": "2026-12-15T02:14:07+00:00",
   "series": [
     {
       "label": "Copper (CPER)",
       "category": "commodities",
-      "last": 32.49,
+      "last": 31.47,
       "units": "usd",
       "chg": {
-        "1d": -0.76,
-        "1w": -3.16,
-        "1m": -13.89,
-        "3m": -17.08,
-        "12m": -3.33
+        "1d": -3.14,
+        "1w": -4.9,
+        "1m": -13.85,
+        "3m": -18.62,
+        "12m": -4.14
       },
-      "pctile_5y": 78.2,
+      "pctile_5y": 75.7,
       "stale": false
     },
     {
@@ -43,22 +43,22 @@
         "3m": -13.42,
         "12m": 42.63
       },
-      "pctile_5y": 67.6,
+      "pctile_5y": 67.5,
       "stale": false
     },
     {
       "label": "Gold (GLD)",
       "category": "commodities",
-      "last": 340.79001,
+      "last": 335.35999,
       "units": "usd",
       "chg": {
-        "1d": 0.78,
-        "1w": -1.76,
-        "1m": -6.68,
-        "3m": -14.54,
-        "12m": -13.34
+        "1d": -1.59,
+        "1w": -3.18,
+        "1m": -5.65,
+        "3m": -14.92,
+        "12m": -15.19
       },
-      "pctile_5y": 76.3,
+      "pctile_5y": 75.5,
       "stale": false
     },
     {
@@ -73,367 +73,367 @@
         "3m": 9.96,
         "12m": -40.46
       },
-      "pctile_5y": 55.1,
+      "pctile_5y": 55.2,
       "stale": false
     },
     {
       "label": "Euro area (EZU",
       "category": "equities.eu",
-      "last": 62.76,
+      "last": 62.16,
       "units": "usd",
       "chg": {
-        "1d": 0.32,
-        "1w": -2.32,
-        "1m": -7.47,
-        "3m": -9.84,
-        "12m": -2.58
+        "1d": -0.96,
+        "1w": -3.99,
+        "1m": -7.62,
+        "3m": -9.03,
+        "12m": -2.84
       },
-      "pctile_5y": 79.7,
+      "pctile_5y": 77.9,
       "stale": false
     },
     {
       "label": "Euro area (EZU",
       "category": "equities.eu",
-      "last": 57.891338,
+      "last": 57.608897,
       "units": "eur",
       "chg": {
-        "1d": 0.32,
-        "1w": -2.32,
+        "1d": -0.96,
+        "1w": -3.3,
+        "1m": -5.53,
+        "3m": -2.69,
+        "12m": 5.63
+      },
+      "pctile_5y": 87.6,
+      "stale": false
+    },
+    {
+      "label": "France (EWQ",
+      "category": "equities.eu",
+      "last": 38.71177,
+      "units": "eur",
+      "chg": {
+        "1d": -0.62,
+        "1w": -2.89,
+        "1m": -2.66,
+        "3m": 0.88,
+        "12m": 1.19
+      },
+      "pctile_5y": 87.2,
+      "stale": false
+    },
+    {
+      "label": "France (EWQ",
+      "category": "equities.eu",
+      "last": 41.77,
+      "units": "usd",
+      "chg": {
+        "1d": -0.62,
+        "1w": -3.58,
         "1m": -4.81,
-        "3m": -3.5,
-        "12m": 5.65
+        "3m": -5.69,
+        "12m": -6.93
       },
-      "pctile_5y": 88.5,
-      "stale": false
-    },
-    {
-      "label": "France (EWQ",
-      "category": "equities.eu",
-      "last": 38.769485,
-      "units": "eur",
-      "chg": {
-        "1d": 0.12,
-        "1w": -2.23,
-        "1m": -1.59,
-        "3m": 0.13,
-        "12m": 1.28
-      },
-      "pctile_5y": 88.3,
-      "stale": false
-    },
-    {
-      "label": "France (EWQ",
-      "category": "equities.eu",
-      "last": 42.029999,
-      "units": "usd",
-      "chg": {
-        "1d": 0.12,
-        "1w": -2.23,
-        "1m": -4.35,
-        "3m": -6.45,
-        "12m": -6.6
-      },
-      "pctile_5y": 70.5,
+      "pctile_5y": 67.9,
       "stale": false
     },
     {
       "label": "Germany (EWG",
       "category": "equities.eu",
-      "last": 39.41,
+      "last": 39.18,
       "units": "usd",
       "chg": {
-        "1d": -0.4,
-        "1w": -2.79,
-        "1m": -8.39,
-        "3m": -8.07,
-        "12m": -7.03
+        "1d": -0.58,
+        "1w": -4.06,
+        "1m": -8.67,
+        "3m": -7.88,
+        "12m": -7.11
       },
-      "pctile_5y": 68.1,
+      "pctile_5y": 67.7,
       "stale": false
     },
     {
       "label": "Germany (EWG",
       "category": "equities.eu",
-      "last": 36.352735,
+      "last": 36.311399,
       "units": "eur",
       "chg": {
-        "1d": -0.4,
-        "1w": -2.79,
-        "1m": -5.75,
-        "3m": -1.6,
-        "12m": 0.82
-      },
-      "pctile_5y": 85.1,
-      "stale": false
-    },
-    {
-      "label": "UK (EWU",
-      "category": "equities.eu",
-      "last": 46.32,
-      "units": "usd",
-      "chg": {
-        "1d": -0.77,
-        "1w": -2.79,
-        "1m": -3.14,
-        "3m": -3.38,
-        "12m": 6.12
-      },
-      "pctile_5y": 86.5,
-      "stale": false
-    },
-    {
-      "label": "UK (EWU",
-      "category": "equities.eu",
-      "last": 42.726686,
-      "units": "eur",
-      "chg": {
-        "1d": -0.77,
-        "1w": -2.79,
-        "1m": -0.35,
-        "3m": 3.42,
-        "12m": 15.07
-      },
-      "pctile_5y": 98.4,
-      "stale": false
-    },
-    {
-      "label": "Denmark (EDEN",
-      "category": "equities.nordic",
-      "last": 114.339,
-      "units": "usd",
-      "chg": {
-        "1d": -0.11,
-        "1w": -2.53,
-        "1m": -3.59,
-        "3m": -0.76,
-        "12m": -1.43
-      },
-      "pctile_5y": 72.6,
-      "stale": false
-    },
-    {
-      "label": "Denmark (MSCI proxy",
-      "category": "equities.nordic",
-      "last": 105.469053,
-      "units": "eur",
-      "chg": {
-        "1d": -0.11,
-        "1w": -2.53,
-        "1m": -0.82,
-        "3m": 6.22,
-        "12m": 6.89
-      },
-      "pctile_5y": 79.8,
-      "stale": false
-    },
-    {
-      "label": "Finland (EFNL",
-      "category": "equities.nordic",
-      "last": 47.115,
-      "units": "usd",
-      "chg": {
-        "1d": -0.07,
-        "1w": -2.19,
-        "1m": -8.07,
-        "3m": -15.75,
-        "12m": -0.22
-      },
-      "pctile_5y": 79.2,
-      "stale": false
-    },
-    {
-      "label": "Finland (MSCI proxy",
-      "category": "equities.nordic",
-      "last": 43.460013,
-      "units": "eur",
-      "chg": {
-        "1d": -0.07,
-        "1w": -2.19,
-        "1m": -5.42,
-        "3m": -9.82,
-        "12m": 8.2
-      },
-      "pctile_5y": 86.1,
-      "stale": false
-    },
-    {
-      "label": "Norway (ENOR",
-      "category": "equities.nordic",
-      "last": 33.81,
-      "units": "usd",
-      "chg": {
-        "1d": -2.06,
-        "1w": -2.93,
-        "1m": -6.68,
-        "3m": -8.37,
-        "12m": 19.26
-      },
-      "pctile_5y": 85.8,
-      "stale": false
-    },
-    {
-      "label": "Norway (MSCI proxy",
-      "category": "equities.nordic",
-      "last": 31.18716,
-      "units": "eur",
-      "chg": {
-        "1d": -2.06,
-        "1w": -2.93,
-        "1m": -3.99,
-        "3m": -1.93,
-        "12m": 29.32
-      },
-      "pctile_5y": 90.4,
-      "stale": false
-    },
-    {
-      "label": "Sweden (EWD",
-      "category": "equities.nordic",
-      "last": 50.02,
-      "units": "usd",
-      "chg": {
-        "1d": -0.32,
-        "1w": -2.48,
-        "1m": -6.05,
-        "3m": -3.62,
-        "12m": 0.7
+        "1d": -0.58,
+        "1w": -3.38,
+        "1m": -6.61,
+        "3m": -1.46,
+        "12m": 0.99
       },
       "pctile_5y": 84.1,
       "stale": false
     },
     {
-      "label": "Sweden (MSCI proxy",
-      "category": "equities.nordic",
-      "last": 46.139655,
+      "label": "UK (EWU",
+      "category": "equities.eu",
+      "last": 45.94,
+      "units": "usd",
+      "chg": {
+        "1d": -0.82,
+        "1w": -3.79,
+        "1m": -4.23,
+        "3m": -3.89,
+        "12m": 6.15
+      },
+      "pctile_5y": 84.6,
+      "stale": false
+    },
+    {
+      "label": "UK (EWU",
+      "category": "equities.eu",
+      "last": 42.57646,
       "units": "eur",
       "chg": {
-        "1d": -0.32,
-        "1w": -2.48,
-        "1m": -3.34,
-        "3m": 3.16,
-        "12m": 9.2
+        "1d": -0.82,
+        "1w": -3.1,
+        "1m": -2.07,
+        "3m": 2.81,
+        "12m": 15.4
       },
-      "pctile_5y": 97.0,
+      "pctile_5y": 97.8,
+      "stale": false
+    },
+    {
+      "label": "Denmark (EDEN",
+      "category": "equities.nordic",
+      "last": 112.497,
+      "units": "usd",
+      "chg": {
+        "1d": -1.61,
+        "1w": -3.52,
+        "1m": -5.52,
+        "3m": -2.07,
+        "12m": -2.57
+      },
+      "pctile_5y": 66.3,
+      "stale": false
+    },
+    {
+      "label": "Denmark (MSCI proxy",
+      "category": "equities.nordic",
+      "last": 104.260426,
+      "units": "eur",
+      "chg": {
+        "1d": -1.61,
+        "1w": -2.83,
+        "1m": -3.38,
+        "3m": 4.75,
+        "12m": 5.93
+      },
+      "pctile_5y": 77.6,
+      "stale": false
+    },
+    {
+      "label": "Finland (EFNL",
+      "category": "equities.nordic",
+      "last": 46.868,
+      "units": "usd",
+      "chg": {
+        "1d": -0.53,
+        "1w": -3.62,
+        "1m": -7.74,
+        "3m": -13.59,
+        "12m": 0.79
+      },
+      "pctile_5y": 78.9,
+      "stale": false
+    },
+    {
+      "label": "Finland (MSCI proxy",
+      "category": "equities.nordic",
+      "last": 43.436515,
+      "units": "eur",
+      "chg": {
+        "1d": -0.53,
+        "1w": -2.94,
+        "1m": -5.65,
+        "3m": -7.57,
+        "12m": 9.58
+      },
+      "pctile_5y": 86.0,
+      "stale": false
+    },
+    {
+      "label": "Norway (ENOR",
+      "category": "equities.nordic",
+      "last": 33.25,
+      "units": "usd",
+      "chg": {
+        "1d": -1.66,
+        "1w": -5.35,
+        "1m": -7.59,
+        "3m": -10.14,
+        "12m": 18.33
+      },
+      "pctile_5y": 85.2,
+      "stale": false
+    },
+    {
+      "label": "Norway (MSCI proxy",
+      "category": "equities.nordic",
+      "last": 30.81557,
+      "units": "eur",
+      "chg": {
+        "1d": -1.66,
+        "1w": -4.68,
+        "1m": -5.5,
+        "3m": -3.87,
+        "12m": 28.65
+      },
+      "pctile_5y": 88.9,
+      "stale": false
+    },
+    {
+      "label": "Sweden (EWD",
+      "category": "equities.nordic",
+      "last": 49.25,
+      "units": "usd",
+      "chg": {
+        "1d": -1.54,
+        "1w": -4.92,
+        "1m": -6.53,
+        "3m": -3.9,
+        "12m": -0.26
+      },
+      "pctile_5y": 81.6,
+      "stale": false
+    },
+    {
+      "label": "Sweden (MSCI proxy",
+      "category": "equities.nordic",
+      "last": 45.644115,
+      "units": "eur",
+      "chg": {
+        "1d": -1.54,
+        "1w": -4.24,
+        "1m": -4.42,
+        "3m": 2.79,
+        "12m": 8.43
+      },
+      "pctile_5y": 95.3,
       "stale": false
     },
     {
       "label": "Dow Jones",
       "category": "equities.us",
-      "last": 48993.88,
+      "last": 48499.55,
       "units": "index",
       "chg": {
-        "1d": -0.31,
-        "1w": -3.48,
-        "1m": -6.65,
-        "3m": -6.81,
-        "12m": 0.6
+        "1d": -1.01,
+        "1w": -3.81,
+        "1m": -7.35,
+        "3m": -6.9,
+        "12m": 0.09
       },
-      "pctile_5y": 84.5,
+      "pctile_5y": 83.2,
       "stale": false
     },
     {
       "label": "Nasdaq 100",
       "category": "equities.us",
-      "last": 25980.12,
+      "last": 26312.85,
       "units": "index",
       "chg": {
-        "1d": -3.25,
-        "1w": -5.91,
-        "1m": -6.35,
-        "3m": -11.54,
-        "12m": 0.79
+        "1d": 1.28,
+        "1w": -2.17,
+        "1m": -7.27,
+        "3m": -10.4,
+        "12m": 2.44
       },
-      "pctile_5y": 86.6,
+      "pctile_5y": 87.1,
       "stale": false
     },
     {
       "label": "Nasdaq Composite",
       "category": "equities.us",
-      "last": 23334.34,
+      "last": 23587.96,
       "units": "index",
       "chg": {
-        "1d": -3.03,
-        "1w": -5.81,
-        "1m": -6.91,
-        "3m": -11.39,
-        "12m": -1.35
+        "1d": 1.09,
+        "1w": -2.48,
+        "1m": -7.38,
+        "3m": -10.42,
+        "12m": -0.03
       },
-      "pctile_5y": 83.3,
+      "pctile_5y": 85.5,
       "stale": false
     },
     {
       "label": "Russell 2000 (IWM)",
       "category": "equities.us",
-      "last": 263.25,
+      "last": 260.92001,
       "units": "usd",
       "chg": {
-        "1d": -0.33,
-        "1w": -4.55,
-        "1m": -7.01,
-        "3m": -8.88,
-        "12m": 2.11
+        "1d": -0.89,
+        "1w": -3.88,
+        "1m": -5.99,
+        "3m": -8.49,
+        "12m": 2.79
       },
-      "pctile_5y": 85.0,
+      "pctile_5y": 84.0,
       "stale": false
     },
     {
       "label": "S&P 500",
       "category": "equities.us",
-      "last": 7046.57,
+      "last": 7066.17,
       "units": "index",
       "chg": {
-        "1d": -2.91,
-        "1w": -4.85,
-        "1m": -6.31,
-        "3m": -7.97,
-        "12m": 2.32
+        "1d": 0.28,
+        "1w": -3.16,
+        "1m": -7.26,
+        "3m": -7.72,
+        "12m": 2.39
       },
-      "pctile_5y": 87.0,
+      "pctile_5y": 87.1,
       "stale": false
     },
     {
       "label": "EUR/INR",
       "category": "fx",
-      "last": 100.004,
+      "last": 99.145,
       "units": "rate",
       "chg": {
-        "1d": -0.7,
-        "1w": -0.42,
-        "1m": -4.08,
-        "3m": -9.72,
-        "12m": -5.48
+        "1d": -0.86,
+        "1w": -1.59,
+        "1m": -4.81,
+        "3m": -10.46,
+        "12m": -6.64
       },
-      "pctile_5y": 71.0,
+      "pctile_5y": 69.9,
       "stale": false
     },
     {
       "label": "EUR/SEK",
       "category": "fx",
-      "last": 11.2785,
+      "last": 11.2915,
       "units": "rate",
       "chg": {
-        "1d": 0.04,
-        "1w": 0.38,
-        "1m": 2.06,
-        "3m": 0.37,
-        "12m": 4.0
+        "1d": 0.12,
+        "1w": 0.69,
+        "1m": 1.66,
+        "3m": 0.16,
+        "12m": 3.72
       },
-      "pctile_5y": 66.2,
+      "pctile_5y": 67.6,
       "stale": false
     },
     {
       "label": "EUR/USD",
       "category": "fx",
-      "last": 1.0841,
+      "last": 1.079,
       "units": "rate",
       "chg": {
-        "1d": 0.2,
-        "1w": -0.9,
-        "1m": -3.35,
-        "3m": -6.69,
-        "12m": -7.02
+        "1d": -0.14,
+        "1w": -0.47,
+        "1m": -3.25,
+        "3m": -7.01,
+        "12m": -8.22
       },
-      "pctile_5y": 39.6,
+      "pctile_5y": 33.6,
       "stale": false
     },
     {
@@ -445,7 +445,7 @@
         "1d": 0.0,
         "1w": 0.0,
         "1m": 0.0,
-        "3m": 11.11,
+        "3m": 0.0,
         "12m": 25.0
       },
       "pctile_5y": 60.5,
@@ -499,16 +499,16 @@
     {
       "label": "US 10Y Treasury yield",
       "category": "rates",
-      "last": 4.93,
+      "last": 4.88,
       "units": "percent",
       "chg": {
-        "1d": 0.2,
-        "1w": -2.95,
-        "1m": -1.0,
-        "3m": -0.6,
-        "12m": 19.37
+        "1d": -1.01,
+        "1w": -2.59,
+        "1m": -2.01,
+        "3m": -1.61,
+        "12m": 17.87
       },
-      "pctile_5y": 95.8,
+      "pctile_5y": 94.9,
       "stale": false
     },
     {
@@ -517,102 +517,102 @@
       "last": 0.14,
       "units": "percent",
       "chg": {
-        "1d": -6.67,
+        "1d": 0.0,
         "1w": -36.36,
-        "1m": -44.0,
+        "1m": -48.15,
         "3m": -57.58,
-        "12m": -77.42
+        "12m": -79.1
       },
-      "pctile_5y": 49.7,
+      "pctile_5y": 49.9,
       "stale": false
     },
     {
       "label": "US 2Y Treasury yield",
       "category": "rates",
-      "last": 4.78,
+      "last": 4.74,
       "units": "percent",
       "chg": {
-        "1d": 0.0,
-        "1w": -1.65,
-        "1m": 1.06,
-        "3m": 3.24,
-        "12m": 35.03
+        "1d": -0.84,
+        "1w": -1.04,
+        "1m": 0.21,
+        "3m": 2.38,
+        "12m": 34.66
       },
-      "pctile_5y": 86.6,
+      "pctile_5y": 84.9,
       "stale": false
     },
     {
       "label": "US 30Y Treasury yield",
       "category": "rates",
-      "last": 5.3,
+      "last": 5.26,
       "units": "percent",
       "chg": {
-        "1d": -0.19,
-        "1w": -2.21,
-        "1m": -0.93,
-        "3m": -0.93,
-        "12m": 10.88
+        "1d": -0.75,
+        "1w": -2.05,
+        "1m": -1.68,
+        "3m": -1.68,
+        "12m": 9.81
       },
-      "pctile_5y": 96.0,
+      "pctile_5y": 94.7,
       "stale": false
     },
     {
       "label": "US High Yield OAS",
       "category": "rates",
-      "last": 3.76,
+      "last": 3.8,
       "units": "percent",
       "chg": {
-        "1d": 3.01,
-        "1w": 8.05,
-        "1m": 13.94,
-        "3m": 41.89,
-        "12m": 29.21
+        "1d": 1.06,
+        "1w": 7.04,
+        "1m": 15.15,
+        "3m": 43.4,
+        "12m": 31.94
       },
-      "pctile_5y": 97.6,
+      "pctile_5y": 98.1,
       "stale": false
     },
     {
       "label": "VIX",
       "category": "volatility",
-      "last": 26.23,
+      "last": 23.25,
       "units": "index",
       "chg": {
-        "1d": 26.53,
-        "1w": 42.09,
-        "1m": 34.79,
-        "3m": 65.59,
-        "12m": 66.33
+        "1d": -11.36,
+        "1w": 7.29,
+        "1m": 32.93,
+        "3m": 46.78,
+        "12m": 56.57
       },
-      "pctile_5y": 88.9,
+      "pctile_5y": 80.4,
       "stale": false
     }
   ],
   "regime": {
-    "curve_10y_2y": 0.15,
+    "curve_10y_2y": 0.14,
     "curve_state": "positive",
-    "hy_oas": 3.76,
+    "hy_oas": 3.8,
     "credit_state": "normal"
   },
   "divergences": [
     {
       "pair": "Credit spreads vs equities",
-      "gap_1m_pp": 20.25,
-      "detail": "US High Yield OAS +13.9% vs S&P 500 -6.3%"
+      "gap_1m_pp": 22.41,
+      "detail": "US High Yield OAS +15.2% vs S&P 500 -7.3%"
     },
     {
       "pair": "Energy vs European equities",
-      "gap_1m_pp": 8.42,
-      "detail": "Crude Oil (Brent) +3.6% vs Euro area (EZU -4.8%"
+      "gap_1m_pp": 9.14,
+      "detail": "Crude Oil (Brent) +3.6% vs Euro area (EZU -5.5%"
     },
     {
       "pair": "Copper vs gold (growth vs fear)",
-      "gap_1m_pp": -7.21,
-      "detail": "Copper (CPER) -13.9% vs Gold (GLD) -6.7%"
+      "gap_1m_pp": -8.2,
+      "detail": "Copper (CPER) -13.8% vs Gold (GLD) -5.7%"
     },
     {
       "pair": "Long rates vs equities",
-      "gap_1m_pp": 5.31,
-      "detail": "US 10Y Treasury yield -1.0% vs S&P 500 -6.3%"
+      "gap_1m_pp": 5.25,
+      "detail": "US 10Y Treasury yield -2.0% vs S&P 500 -7.3%"
     }
   ],
   "extremes_5y": [
@@ -622,34 +622,24 @@
       "last": 3.821169
     },
     {
-      "label": "UK (EWU",
-      "pctile_5y": 98.4,
-      "last": 42.726686
-    },
-    {
       "label": "Germany 10Y government bond yield",
       "pctile_5y": 98.3,
       "last": 3.415909
     },
     {
       "label": "US High Yield OAS",
-      "pctile_5y": 97.6,
-      "last": 3.76
+      "pctile_5y": 98.1,
+      "last": 3.8
+    },
+    {
+      "label": "UK (EWU",
+      "pctile_5y": 97.8,
+      "last": 42.57646
     },
     {
       "label": "Sweden (MSCI proxy",
-      "pctile_5y": 97.0,
-      "last": 46.139655
-    },
-    {
-      "label": "US 30Y Treasury yield",
-      "pctile_5y": 96.0,
-      "last": 5.3
-    },
-    {
-      "label": "US 10Y Treasury yield",
-      "pctile_5y": 95.8,
-      "last": 4.93
+      "pctile_5y": 95.3,
+      "last": 45.644115
     }
   ],
   "data_quality": {
