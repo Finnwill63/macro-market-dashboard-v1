@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:03:55+00:00",
+  "generated": "2026-12-21T15:50:44+00:00",
   "method": "percentile bands, 10y window, 20/80 cuts",
   "mix": {
     "bull": 1,
@@ -45,10 +45,10 @@
       "override_applied": false,
       "window_years": 10.0,
       "edges": {
-        "bear_at": 4.268,
+        "bear_at": 4.27,
         "bull_at": 1.67
       },
-      "distance_to_bear": 0.632,
+      "distance_to_bear": 0.63,
       "distance_to_bull": 3.23,
       "as_of": "2026-12-16"
     },
