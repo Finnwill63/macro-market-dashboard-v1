@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:06:16+00:00",
+  "generated": "2026-12-25T14:01:57+00:00",
   "series": [
     {
       "label": "Copper (CPER)",
@@ -514,16 +514,16 @@
     {
       "label": "US 10Y-2Y spread",
       "category": "rates",
-      "last": 0.17,
+      "last": 0.19,
       "units": "percent",
       "chg": {
-        "1d": 0.0,
-        "1w": -10.53,
-        "1m": -41.38,
-        "3m": -45.16,
-        "12m": -75.71
+        "1d": 11.76,
+        "1w": 5.56,
+        "1m": -32.14,
+        "3m": -47.22,
+        "12m": -72.06
       },
-      "pctile_5y": 51.5,
+      "pctile_5y": 52.9,
       "stale": false
     },
     {
@@ -559,16 +559,16 @@
     {
       "label": "US High Yield OAS",
       "category": "rates",
-      "last": 3.58,
+      "last": 3.55,
       "units": "percent",
       "chg": {
-        "1d": 0.28,
-        "1w": -8.44,
-        "1m": -4.79,
-        "3m": 31.14,
-        "12m": 24.31
+        "1d": -0.84,
+        "1w": -8.74,
+        "1m": -2.2,
+        "3m": 26.79,
+        "12m": 25.44
       },
-      "pctile_5y": 93.5,
+      "pctile_5y": 92.6,
       "stale": false
     },
     {
@@ -590,14 +590,14 @@
   "regime": {
     "curve_10y_2y": 0.17,
     "curve_state": "positive",
-    "hy_oas": 3.58,
+    "hy_oas": 3.55,
     "credit_state": "normal"
   },
   "divergences": [
     {
       "pair": "Credit spreads vs equities",
-      "gap_1m_pp": -6.74,
-      "detail": "US High Yield OAS -4.8% vs S&P 500 +1.9%"
+      "gap_1m_pp": -4.15,
+      "detail": "US High Yield OAS -2.2% vs S&P 500 +1.9%"
     },
     {
       "pair": "Copper vs gold (growth vs fear)",
